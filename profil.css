@@ -1,0 +1,39 @@
+body{
+    background-color:lightyellow;  
+}
+
+.carte{
+    background-color: GREEN;
+    color: darkblue;
+    font-family: 'poppins', sans-serif;
+    text-align: center;
+    line-height: 1.8;
+    padding: 20px;
+    border: 20px solid darkblue;
+    margin: 90px;
+    border-radius: 40px;
+    width: 800px;
+    height: 400px;
+    box-sizing: border-box;
+}
+.carte h1{
+    font-size: 30px;
+}
+.carte__buton{
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 08px;
+    text-decoration: none;
+}
+.carte__buton--rouge{
+    display: inline-block;
+    background-color: red;
+    color:white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 08px;
+    text-decoration: none;
+}
